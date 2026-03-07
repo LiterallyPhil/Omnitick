@@ -5,7 +5,7 @@
 Get the system up and running in 60 seconds:
 
 ```bash
-git clone https://github.com/your-username/omnitick-backend.git
+git clone https://github.com/LiterallyPhil/omnitick-backend.git
 cd omnitick-backend
 docker-compose up --build
 ```
@@ -98,7 +98,8 @@ Response (201 Created):
 
 📽️ Demo
 
-(Place a GIF here showing your FastAPI Swagger UI and a terminal window running Docker logs side-by-side)
+<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/4b54a3d7-eeb5-4e88-bd63-d011fc2b21a3" />
+
 
 🤝 Contributing
 
