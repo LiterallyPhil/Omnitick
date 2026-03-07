@@ -1,0 +1,39 @@
+# Database Migrations
+
+This folder contains Alembic migrations for the Omnitick database schema.
+
+## Migrations
+
+- `001_create_users_table.py` - Create users table
+- `002_create_events_table.py` - Create events table
+- `003_create_bookings_table.py` - Create bookings table with foreign keys
+- `004_create_seat_reservations_table.py` - Create seat reservations with unique constraint
+
+## Usage
+
+Apply all migrations:
+```bash
+alembic upgrade head
+```
+
+Generate a new migration after model changes:
+```bash
+alembic revision --autogenrate -m "description"
+```
+
+Rollback one migration:
+```bash
+alembic downgrade -1
+```
+
+Check current migration:
+```bash
+alembic current
+```
+
+## Workflow
+
+1. Modify SQLAlchemy models in `app/models/`
+2. Run `alembic revision --autogenerate -m "your message"`
+3. Review generated migration
+4. Run `alembic upgrade head`
