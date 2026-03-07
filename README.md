@@ -69,8 +69,6 @@ MAIL_API_KEY=your_key_here
 
 🧪 Running Tests
 
-Senior developers check for this first.
-
 ```bash
 docker-compose run app pytest
 ```
@@ -113,9 +111,3 @@ Response (201 Created):
 📄 License
 
 Distributed under the MIT License. See LICENSE for more information.
-
----
-
-Your Next Step
-
-Would you like me to show you how to write the specific SQLAlchemy model for this project that includes the UniqueConstraint we discussed? This is the "secret sauce" that proves you can prevent race conditions!
